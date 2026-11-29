@@ -52,14 +52,7 @@ export default function BuildersVault() {
             whileTap={{ scale: 0.96 }}
             className="bg-yellow-400 text-black px-6 py-3 rounded-xl font-semibold"
           >
-            Enter the Vault
-          </motion.a>
-          <motion.a
-            href="#builds"
-            whileHover={{ scale: 1.06, boxShadow: "0 0 30px rgba(236,72,153,0.45)" }}
-            whileTap={{ scale: 0.96 }}
-            className="border border-pink-500 px-6 py-3 rounded-xl"
-          >
+      
             View Builds
           </motion.a>
         </div>
@@ -101,17 +94,6 @@ export default function BuildersVault() {
     </div>
   </motion.div>
 
-  {/* LeadGhost */}
-  <motion.div
-    whileHover={{ scale: 1.05 }}
-    className="bg-zinc-900 p-5 rounded-xl text-center"
-  >
-    <img src="/leadghost.png" className="h-32 mx-auto mb-4" />
-    <h2 className="text-xl font-bold">LeadGhost</h2>
-    <p className="text-gray-400 text-sm">
-      Automated lead generation system that captures and converts leads.
-    </p>
-  </motion.div>
 
   {/* FootFlirt */}
   <motion.a
@@ -141,28 +123,7 @@ export default function BuildersVault() {
     </p>
   </motion.div>
 
-  {/* Lead Recovery */}
-<motion.div
-  whileHover={{ scale: 1.05 }}
-  className="bg-zinc-900 p-5 rounded-xl text-center border border-yellow-400/20"
->
-  <div className="h-32 flex items-center justify-center text-6xl mb-4">
-    📞
-  </div>
 
-  <h2 className="text-xl font-bold">Lead Recovery</h2>
-
-  <p className="text-gray-400 text-sm mb-4">
-    Helping local service businesses stop losing customers from missed calls and slow follow-up.
-  </p>
-
-  <a
-    href="/lead-recovery"
-    className="inline-block bg-yellow-400 text-black px-4 py-2 rounded-lg font-semibold"
-  >
-    Learn More
-  </a>
-</motion.div>
 
   {/* BuilderVault Labs */}
   <motion.a
