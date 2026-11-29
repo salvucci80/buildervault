@@ -71,7 +71,7 @@ export default function BuildersVault() {
     whileHover={{ scale: 1.05 }}
     className="bg-zinc-900 p-5 rounded-xl text-center border border-cyan-400/20"
   >
-        <img src="/cleaning-copilot.png" className="h-32 mx-auto mb-4 rounded-2xl" />
+    <img src="/icon.png" className="h-32 mx-auto mb-4 rounded-2xl" />
 
     <h2 className="text-xl font-bold">Cleaning Biz Copilot</h2>
 
