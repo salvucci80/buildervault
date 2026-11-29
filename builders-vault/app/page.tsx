@@ -46,32 +46,34 @@ export default function BuildersVault() {
           Inside the Vault: Systems Built to Generate.
         </p>
         <div className="mt-8 flex justify-center gap-4 flex-wrap">
-          <motion.button
+          <motion.a
+            href="#builds"
             whileHover={{ scale: 1.06, boxShadow: "0 0 30px rgba(250,204,21,0.55)" }}
             whileTap={{ scale: 0.96 }}
             className="bg-yellow-400 text-black px-6 py-3 rounded-xl font-semibold"
           >
             Enter the Vault
-          </motion.button>
-          <motion.button
+          </motion.a>
+          <motion.a
+            href="#builds"
             whileHover={{ scale: 1.06, boxShadow: "0 0 30px rgba(236,72,153,0.45)" }}
             whileTap={{ scale: 0.96 }}
             className="border border-pink-500 px-6 py-3 rounded-xl"
           >
             View Builds
-          </motion.button>
+          </motion.a>
         </div>
       </motion.section>
 
 {/* PROJECTS */}
-<div className="grid md:grid-cols-3 gap-6 px-6 max-w-5xl mx-auto mt-10">
+<div id="builds" className="scroll-mt-10 grid md:grid-cols-3 gap-6 px-6 max-w-5xl mx-auto mt-10">
 
     {/* Cleaning Biz Copilot */}
   <motion.div
     whileHover={{ scale: 1.05 }}
     className="bg-zinc-900 p-5 rounded-xl text-center border border-cyan-400/20"
   >
-    <img src="/icon.png" className="h-32 mx-auto mb-4 rounded-2xl" />
+    <img src="/icon.png" alt="Cleaning Biz Copilot" className="h-32 mx-auto mb-4 rounded-2xl" />
 
     <h2 className="text-xl font-bold">Cleaning Biz Copilot</h2>
 
@@ -112,16 +114,20 @@ export default function BuildersVault() {
   </motion.div>
 
   {/* FootFlirt */}
-  <motion.div
+  <motion.a
+    href="https://footflirt.app"
+    target="_blank"
+    rel="noopener noreferrer"
     whileHover={{ scale: 1.05 }}
-    className="bg-zinc-900 p-5 rounded-xl text-center"
+    className="bg-zinc-900 p-5 rounded-xl text-center block cursor-pointer"
+    aria-label="Visit FootFlirt"
   >
-    <img src="/footflirt.png" className="h-32 mx-auto mb-4" />
+    <img src="/footflirt.png" alt="FootFlirt" className="h-32 mx-auto mb-4" />
     <h2 className="text-xl font-bold">FootFlirt</h2>
     <p className="text-gray-400 text-sm">
       A bold creator app where users post, get rated, tipped, and build loyal fanbases.
     </p>
-  </motion.div>
+  </motion.a>
 
   {/* TrashPanda */}
   <motion.div
@@ -158,11 +164,35 @@ export default function BuildersVault() {
   </a>
 </motion.div>
 
+  {/* BuilderVault Labs */}
+  <motion.a
+    href="https://buildervaultlabs.com"
+    target="_blank"
+    rel="noopener noreferrer"
+    whileHover={{ scale: 1.05 }}
+    className="bg-zinc-900 p-5 rounded-xl text-center block border border-pink-500/20"
+    aria-label="Visit BuilderVault Labs"
+  >
+    <div className="h-32 flex items-center justify-center text-6xl mb-4">🖥️</div>
+    <h2 className="text-xl font-bold">BuilderVault Labs</h2>
+    <p className="text-gray-400 text-sm mb-4">
+      Websites for small businesses, with a working preview before you pay.
+    </p>
+    <span className="inline-block border border-pink-500 px-4 py-2 rounded-lg font-semibold">
+      Get a Website
+    </span>
+  </motion.a>
+
 </div>
 
       {/* FOOTER */}
-      <footer className="text-center py-10 text-gray-500 text-sm">
-        © The Builder’s Vault
+      <footer className="mt-16 border-t border-zinc-800 px-6 py-8 text-center text-sm text-gray-500">
+        <div className="flex flex-wrap items-center justify-center gap-5">
+          <a href="/terms" className="transition hover:text-white">Terms of Service</a>
+          <a href="/privacy" className="transition hover:text-white">Privacy Policy</a>
+          <a href="mailto:jackie@buildersvault.com" className="transition hover:text-white">Contact</a>
+        </div>
+        <p className="mt-4">© {new Date().getFullYear()} Builder Vault. All rights reserved.</p>
       </footer>
       </div>
 </div>
