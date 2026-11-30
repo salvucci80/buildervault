@@ -144,6 +144,23 @@ export default function BuildersVault() {
     </span>
   </motion.a>
 
+  {/* Jackie UGC */}
+  <motion.a
+    href="/ugc"
+    whileHover={{ scale: 1.05 }}
+    className="bg-zinc-900 p-5 rounded-xl text-center block border border-pink-500/30"
+    aria-label="View Jackie's UGC portfolio"
+  >
+    <img src="/ugc/jackie.jpg" alt="Jackie, UGC creator" className="h-32 w-32 object-cover mx-auto mb-4 rounded-full border-2 border-pink-500" />
+    <h2 className="text-xl font-bold">Jackie UGC</h2>
+    <p className="text-gray-400 text-sm mb-4">
+      UGC creator for tech, electronics, fashion and beauty brands.
+    </p>
+    <span className="inline-block bg-pink-500 text-white px-4 py-2 rounded-lg font-semibold">
+      View Portfolio
+    </span>
+  </motion.a>
+
 </div>
 
       {/* FOOTER */}
