@@ -95,6 +95,39 @@ export default function BuildersVault() {
   </motion.div>
 
 
+  {/* Landscaping & Lawn Pro */}
+  <motion.div
+    whileHover={{ scale: 1.05 }}
+    className="bg-zinc-900 p-5 rounded-xl text-center border border-green-400/20"
+  >
+    <img src="/lawn-pro.png" alt="Landscaping & Lawn Pro" className="h-32 mx-auto mb-4 rounded-2xl" />
+
+    <h2 className="text-xl font-bold">Landscaping &amp; Lawn Pro</h2>
+
+    <p className="text-gray-400 text-sm mb-4">
+      A Claude plugin for lawn care businesses: mowing and cleanup quotes, customer messages, and crew job sheets.
+    </p>
+
+    <div className="flex gap-2 justify-center">
+      <a
+        href="https://github.com/salvucci80/buildervault-claude-plugins/tree/main/plugins/landscaping-lawn-pro"
+        target="_blank"
+        rel="noopener noreferrer"
+        className="inline-block bg-zinc-800 text-white px-4 py-2 rounded-lg font-semibold"
+      >
+        Free
+      </a>
+      <a
+        href="https://vaultbuilder.gumroad.com/l/lawnpro"
+        target="_blank"
+        rel="noopener noreferrer"
+        className="inline-block bg-green-400 text-black px-4 py-2 rounded-lg font-semibold"
+      >
+        Get Pro+ $29
+      </a>
+    </div>
+  </motion.div>
+
   {/* FootFlirt */}
   <motion.a
     href="https://footflirt.app"
